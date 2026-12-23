@@ -30,18 +30,59 @@ const joaoVitor = {
 };
 ```
 
-<h2 align="center"> Projetos &amp; Open Source em Destaque </h2>
+<h1 align="center"> Projetos &amp; Open Source </h1>
 
 <div align="center">
-
-| Projeto | Stack | Descrição |
-| :--- | :--- | :--- |
-| **[app-order-service](https://github.com/LoselSpt/app-order-service)** | Java · Spring Boot · Docker | Sistema de pedidos com arquitetura de microsserviços (`order-service`, `customer-service`, `commons`) |
-| **[ClinicaHealthWay](https://github.com/LoselSpt/ClinicaHealthWay)** | Java · Maven · MySQL | Monolito ERP completo para gerenciamento clínico |
-| **[R.E.P.O](https://github.com/LoselSpt/R.E.P.O)** | Python · SQLite FTS5 · MCP | Motor cognitivo local, compilador de contexto e servidor MCP |
-| **[codex-orgst-backend](https://github.com/LoselSpt/codex-orgst-backend)** | Python · Docker | Back-end da plataforma Orgst para comunidade de mentoria DEV |
-| **[abashev/vfs-s3#442](https://github.com/abashev/vfs-s3/pull/442)** | Java 17 · Gradle | Contribuição open-source: preservação de caracteres especiais em URIs S3 (`#114`) |
-
+  <table>
+    <tr>
+      <td width="50%" valign="top">
+        <a href="https://github.com/LoselSpt/app-order-service">
+          <img src="https://img.shields.io/badge/app--order--service-10474C?style=for-the-badge&logo=spring&logoColor=6DB33F" alt="app-order-service" />
+        </a>
+        <br/><br/>
+        Sistema de pedidos com arquitetura de microsserviços (<code>order-service</code>, <code>customer-service</code>, <code>commons</code>).
+        <br/><br/>
+        <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
+        <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" />
+        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+      </td>
+      <td width="50%" valign="top">
+        <a href="https://github.com/LoselSpt/ClinicaHealthWay">
+          <img src="https://img.shields.io/badge/ClinicaHealthWay-10474C?style=for-the-badge&logo=openjdk&logoColor=white" alt="ClinicaHealthWay" />
+        </a>
+        <br/><br/>
+        Monolito ERP completo para gerenciamento clínico com cadastros, agendamentos, prontuário e controle de acesso.
+        <br/><br/>
+        <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
+        <img src="https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white" />
+        <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+      </td>
+    </tr>
+    <tr>
+      <td width="50%" valign="top">
+        <a href="https://github.com/LoselSpt/R.E.P.O">
+          <img src="https://img.shields.io/badge/R.E.P.O-10474C?style=for-the-badge&logo=python&logoColor=3776AB" alt="R.E.P.O" />
+        </a>
+        <br/><br/>
+        Motor cognitivo local, grafo neural Obsidian, compilador de contexto FTS5 e servidor MCP.
+        <br/><br/>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+        <img src="https://img.shields.io/badge/SQLite_FTS5-003B57?style=flat-square&logo=sqlite&logoColor=white" />
+        <img src="https://img.shields.io/badge/MCP-63B3ED?style=flat-square" />
+      </td>
+      <td width="50%" valign="top">
+        <a href="https://github.com/abashev/vfs-s3/pull/442">
+          <img src="https://img.shields.io/badge/abashev%2Fvfs--s3_%23442-10474C?style=for-the-badge&logo=github&logoColor=white" alt="vfs-s3 PR #442" />
+        </a>
+        <br/><br/>
+        Contribuição open-source: preservação de caracteres especiais no parsing de URIs S3 (<code>#114</code>).
+        <br/><br/>
+        <img src="https://img.shields.io/badge/Open_Source-4ADE80?style=flat-square&logo=opensourceinitiative&logoColor=black" />
+        <img src="https://img.shields.io/badge/Java_17-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
+        <img src="https://img.shields.io/badge/Gradle-02303A?style=flat-square&logo=gradle&logoColor=white" />
+      </td>
+    </tr>
+  </table>
 </div>
 
 
