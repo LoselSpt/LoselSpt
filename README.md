@@ -12,7 +12,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joaovitorss19/)
 &nbsp;
-
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-10474C?style=for-the-badge&logo=vercel&logoColor=white)](https://www.portifoliolosel.dev/)
 
 </div>
 
@@ -20,15 +20,29 @@
 const joaoVitor = {
   idade                 : 20,
   localizacao           : "Araguari, MG — Brasil",
-  formacao              : "Cursando Análise e Desenvolvimento de Sistemas 4/5",
-  ingles                : "Intermediario",
+  formacao              : "Cursando Análise e Desenvolvimento de Sistemas (4/5)",
+  ingles                : "Intermediário",
 
-  construindoAtualmente : ["Java", "JavaScript", "Python", "Arquitetura de Software", "Padrões de Projeto"],
-  buscandoPor           : ["Estágio", "Colaboração em Open Source"],
+  stackPrincipal        : ["Java 17", "Spring Boot 3", "APIs REST", "Microsserviços", "Python", "SQL", "Docker"],
+  buscandoPor           : ["Desenvolvedor Back-end Júnior", "Estágio em Back-end", "Open Source"],
 
-  superpoder            : "Google, Pesquisar e ir atras de conhecimento não mata ninguem",
+  superpoder            : "Pesquisar, quebrar a cabeça e ir atrás da solução até funcionar",
 };
 ```
+
+<h2 align="center"> Projetos &amp; Open Source em Destaque </h2>
+
+<div align="center">
+
+| Projeto | Stack | Descrição |
+| :--- | :--- | :--- |
+| **[app-order-service](https://github.com/LoselSpt/app-order-service)** | Java · Spring Boot · Docker | Sistema de pedidos com arquitetura de microsserviços (`order-service`, `customer-service`, `commons`) |
+| **[ClinicaHealthWay](https://github.com/LoselSpt/ClinicaHealthWay)** | Java · Maven · MySQL | Monolito ERP completo para gerenciamento clínico |
+| **[R.E.P.O](https://github.com/LoselSpt/R.E.P.O)** | Python · SQLite FTS5 · MCP | Motor cognitivo local, compilador de contexto e servidor MCP |
+| **[codex-orgst-backend](https://github.com/LoselSpt/codex-orgst-backend)** | Python · Docker | Back-end da plataforma Orgst para comunidade de mentoria DEV |
+| **[abashev/vfs-s3#442](https://github.com/abashev/vfs-s3/pull/442)** | Java 17 · Gradle | Contribuição open-source: preservação de caracteres especiais em URIs S3 (`#114`) |
+
+</div>
 
 
 <h1 align="center"> Meus Status </h1>
@@ -47,7 +61,7 @@ const joaoVitor = {
     </tr>
     <tr>
       <td align="center">
-        <img src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=LoselSpt&theme=algolia" height="195" />
+        <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=LoselSpt&theme=algolia" height="195" />
       </td>
       <td align="center">
         <a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=LoselSpt&theme=algolia&hide_border=true&locale=pt_BR&date_format=j%20M%5B%20Y%5D" alt="GitHub Streak" /></a>
