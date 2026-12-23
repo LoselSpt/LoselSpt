@@ -36,6 +36,30 @@ const joaoVitor = {
   <table>
     <tr>
       <td width="50%" valign="top">
+        <a href="https://github.com/GrupoWinners/ProjectAuraClinic">
+          <img src="https://img.shields.io/badge/Aura_Clinic_(GrupoWinners)-10474C?style=for-the-badge&logo=spring&logoColor=6DB33F" alt="ProjectAuraClinic" />
+        </a>
+        <br/><br/>
+        <b>Tech Lead &amp; PO</b> — Plataforma de clínica médica baseada em arquitetura de microsserviços.
+        <br/><br/>
+        <img src="https://img.shields.io/badge/Tech_Lead_%26_PO-7C3AED?style=flat-square" />
+        <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
+        <img src="https://img.shields.io/badge/Microsserviços-6DB33F?style=flat-square" />
+      </td>
+      <td width="50%" valign="top">
+        <a href="https://github.com/GrupoWinners/AgroTracer">
+          <img src="https://img.shields.io/badge/AgroTracer_(GrupoWinners)-10474C?style=for-the-badge&logo=python&logoColor=3776AB" alt="AgroTracer" />
+        </a>
+        <br/><br/>
+        <b>Tech Lead &amp; PO</b> — Plataforma de rastreabilidade pecuária declarada e estimativa de pegada de carbono (CO₂e) via QR Code.
+        <br/><br/>
+        <img src="https://img.shields.io/badge/Tech_Lead_%26_PO-7C3AED?style=flat-square" />
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+        <img src="https://img.shields.io/badge/QR_Code-181717?style=flat-square" />
+      </td>
+    </tr>
+    <tr>
+      <td width="50%" valign="top">
         <a href="https://github.com/LoselSpt/app-order-service">
           <img src="https://img.shields.io/badge/app--order--service-10474C?style=for-the-badge&logo=spring&logoColor=6DB33F" alt="app-order-service" />
         </a>
