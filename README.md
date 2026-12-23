@@ -141,36 +141,29 @@ const joaoVitor = {
 
  ## Tech Stack
 
-**⚡ Proficiente**
+**⚡ Principal (Back-end &amp; Infra)**
 
-<img src="https://skillicons.dev/icons?i=java" width="28"/> ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=&logoColor=white)
-<img src="https://skillicons.dev/icons?i=js" width="28"/> ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=&logoColor=black)
-<img src="https://skillicons.dev/icons?i=python" width="28"/> ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=&logoColor=white)
-<img src="https://skillicons.dev/icons?i=html" width="28"/> ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=&logoColor=white)
-<img src="https://skillicons.dev/icons?i=docker" width="28"/> ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=&logoColor=white)
-<img src="https://skillicons.dev/icons?i=kubernetes" width="28"/> ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=&logoColor=white)
-<img src="https://skillicons.dev/icons?i=spring" width="28"/> ![Spring](https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=&logoColor=white)
-<img src="https://skillicons.dev/icons?i=git" width="28"/> ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=&logoColor=white)
-<img src="https://skillicons.dev/icons?i=github" width="28"/> ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
-**🔧 Experiência**
+**🔧 Experiência (Dados, Build &amp; Web)**
 
-<img src="https://skillicons.dev/icons?i=mysql" width="28"/> ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=&logoColor=white)
-
-
-
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
+![Gradle](https://img.shields.io/badge/Gradle-02303A?style=for-the-badge&logo=gradle&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 
 **🌱 Explorando**
 
-<img src="https://skillicons.dev/icons?i=ts" width="28"/> ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=&logoColor=white)
-<img src="https://skillicons.dev/icons?i=nginx" width="28"/> ![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=&logoColor=white)
-<img src="https://skillicons.dev/icons?i=supabase" width="28"/> ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=&logoColor=black)
-<img src="https://skillicons.dev/icons?i=postgres" width="28"/> ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=&logoColor=white)
-<img src="https://skillicons.dev/icons?i=mongodb" width="28"/> ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=&logoColor=white)
-<img src="https://skillicons.dev/icons?i=figma" width="28"/> ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=&logoColor=white)
-<img src="https://skillicons.dev/icons?i=gitlab" width="28"/> ![GitLab](https://img.shields.io/badge/GitLab-FCA121?style=for-the-badge&logo=&logoColor=white)
-
-
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 
 </div>
 
